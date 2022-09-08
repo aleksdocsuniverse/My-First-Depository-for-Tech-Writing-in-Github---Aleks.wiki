@@ -22,9 +22,3 @@ Note: Tables are not mobile friendly. Useful only on PC and laptop.
 
 ![This is Lulu](https://github.com/aleksdocsuniverse/My-First-Depository-for-Tech-Writing-in-Github---Aleks/blob/main/Lulu%20for%20Repository%20exercise.jpg)
 
-`<div align="left">
-<a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk">
-<img src"https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg"
-style="width:100%;">
-</a>
-</div>`
