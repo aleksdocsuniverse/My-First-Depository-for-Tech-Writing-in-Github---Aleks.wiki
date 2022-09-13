@@ -4,9 +4,15 @@
 
 2. Note
 
-3. Installation
+3. Download
 
 4. Configuration
+
+4.1. MySQL Server
+
+4.2. MySQL Workbench
+
+4.3. Installation
 
 5. Congratulation
 
@@ -25,13 +31,13 @@ MySQL Installer version is 8.0.30.
 
 2. Select **Downloads** tab 
 
-3. Scroll down the page and select the link [MySQL Community (GPL) Downloads](https://dev.mysql.com/downloads/)
+3. Scroll down the page and select the link [MySQL Community (GPL) Downloads]
 
-4. Select the link [MySQL Installer for Windows](https://dev.mysql.com/downloads/windows/)
+4. Select the link [MySQL Installer for Windows]
 
 5. Select the first blue **Download** button 
 
-6. Scroll down the page and select [No thanks, just start my download.](https://dev.mysql.com/get/Downloads/MySQLInstaller/mysql-installer-web-community-8.0.30.0.msi)
+6. Scroll down the page and select [No thanks, just start my download.]
 
 7. Installer will be downloading at the bottom left on you screen
 
