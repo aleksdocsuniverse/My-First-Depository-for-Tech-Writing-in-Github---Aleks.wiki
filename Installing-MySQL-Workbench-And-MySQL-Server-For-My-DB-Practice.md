@@ -1,20 +1,21 @@
 ## Table of Contents
 
-1. Intro
+1. [Intro](Intro)
 
-2. Note
+2. [Note](Note)
 
-3. Download
+3. [Download](Download)
 
-4. Configuration
+4. [Configuration](Configuration)
 
-   4.1. MySQL Server
+   4.1. [MySQL Server](MySQL-Server)
 
-   4.2. MySQL Workbench
+   4.2. [MySQL Workbench](MySQL-Workbench)
 
-   4.3. Finishing download and installation
+   4.3. [Finishing download and installation](Finishing-download-and-installation)
 
-5. Congratulation
+5. [Congratulation](Congratulation)
+
 
 ## Intro
 
