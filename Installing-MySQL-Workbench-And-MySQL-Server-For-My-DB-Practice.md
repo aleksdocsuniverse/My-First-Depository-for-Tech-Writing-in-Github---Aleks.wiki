@@ -1,20 +1,20 @@
 ## Table of Contents
 
-1. [Intro](Intro)
+1. Intro
 
-2. [Note](Note)
+2. Note
 
-3. [Download](Download)
+3. Download
 
-4. [Configuration](Configuration)
+4. Configuration
 
-   4.1. [MySQL Server](MySQL-Server)
+   4.1. MySQL Server
 
-   4.2. [MySQL Workbench](MySQL-Workbench)
+   4.2. MySQL Workbench
 
-   4.3. [Finishing download and installation](Finishing-download-and-installation)
+   4.3. Finishing download and installation
 
-5. [Congratulation](Congratulation)
+5. Congratulation
 
 
 ## Intro
@@ -28,9 +28,9 @@ MySQL Installer version is 8.0.30.
 
 ## Download
 
-1. Search for _MySQL_ in the browser
+1. Search for _MySQL.com_ in the browser
 
-2. Select the **Downloads** tab 
+2. Once on the site, select the **Downloads** tab 
 
 3. Scroll down the page and select the link [MySQL Community (GPL) Downloads]
 
