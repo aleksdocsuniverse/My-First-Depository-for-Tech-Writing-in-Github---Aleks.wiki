@@ -1,6 +1,6 @@
 # Table of contents
 
-1. [Welcome to the My First Repository for Tech Writing in a Github Aleks Wiki!](Welcome-to-the-My-First-Repository-for-Tech-Writing-in-Github-Aleks-wiki-!)
+1. [Welcome to the My First Repository for Tech Writing in the Github Aleks Wiki!](Welcome-to-the-My-First-Repository-for-Tech-Writing-in-Github-Aleks-wiki-!)
 
 
 # Welcome to the My-First-Repository-for-Tech-Writing-in-Github---Aleks wiki!
