@@ -5,7 +5,7 @@
 
 ## Welcome to the My-First-Repository-for-Tech-Writing-in-Github---Aleks wiki!
 
-## Sub-title
+## Subtitle
 
 Here's my documentation.
 
