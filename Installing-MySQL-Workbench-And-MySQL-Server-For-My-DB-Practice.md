@@ -8,11 +8,11 @@
 
 4. Configuration
 
-4.1. MySQL Server
+   4.1. MySQL Server
 
-4.2. MySQL Workbench
+   4.2. MySQL Workbench
 
-4.3. Installation
+   4.3. Installation
 
 5. Congratulation
 
@@ -27,7 +27,7 @@ MySQL Installer version is 8.0.30.
 
 ## Download
 
-1. Search for _MySQL_ in the browser or type in _https://www.mysql.com/_ in the URL bar
+1. Search for _MySQL_ in the browser
 
 2. Select **Downloads** tab 
 
