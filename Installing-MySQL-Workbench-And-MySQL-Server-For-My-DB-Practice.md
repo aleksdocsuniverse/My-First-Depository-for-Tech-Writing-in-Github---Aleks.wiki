@@ -12,7 +12,7 @@
 
    4.2. MySQL Workbench
 
-   4.3. Installation
+   4.3. Finishing download and installation
 
 5. Congratulation
 
@@ -29,7 +29,7 @@ MySQL Installer version is 8.0.30.
 
 1. Search for _MySQL_ in the browser
 
-2. Select **Downloads** tab 
+2. Select the **Downloads** tab 
 
 3. Scroll down the page and select the link [MySQL Community (GPL) Downloads]
 
@@ -45,7 +45,7 @@ MySQL Installer version is 8.0.30.
 
 ### MySQL Server
 
-1. Click on the installer downloaded at the bottom of your screen
+1. Select the installer downloaded at the bottom of your screen
 
 2. Select the last radio button **Custom** 
 
@@ -80,16 +80,33 @@ MySQL Installer version is 8.0.30.
 7. **MySQL Workbench 8.0.30 - x64** will appear in the box _Products To Be Installed_
 
 
-### Installation
+### Finishing download and installation
 
 1. Select the **Next** button at the bottom right of the window
 
-2. Select the **Execute** button to resolve the requirements (if this option appears)
+2. Select the **Execute** button to finish the process
 
-3. Select the **Execute** button to finish the process
+3. Select the **Next** button to finish the installation
 
-4. Select the **Next** button to finish the installation
+4. Select the **Next** button to Configure the server
 
-5. Select the **Next** button to Configure the server
+7. Leave all default values on the _Type and Networking_ window and click on the **Next** button
 
-6. ... TO BE CONTINUED
+8. Leave the selected radio button on the _Authentication_ window and click on the **Next** button
+
+9. Enter twice the same password that you will use for your server login and Select the **Next** button
+
+10. Leave all default values on the _Windows Service_ window and select the **Next** button
+
+11. Select the **Execute** button on _Apply Configuration_ page 
+
+12. Once the **Finish** button becomes active, select it
+
+13. Select the **Next** button on the _Product Configuration_ window
+
+## Congratulations
+
+1. On the Installation complete, you can deselect the checkbox if you don't want to start MySQL automatically after the setup
+
+2. Select the **Finish** button on the _Installation complete_ window
+
