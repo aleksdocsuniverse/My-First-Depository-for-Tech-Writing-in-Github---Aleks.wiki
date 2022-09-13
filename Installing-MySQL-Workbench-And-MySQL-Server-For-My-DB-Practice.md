@@ -1,6 +1,6 @@
 ## Table of Contents
 
-1. [Intro](Intro)
+1. [Intro](## Intro)
 
 2. [Note](Note)
 
